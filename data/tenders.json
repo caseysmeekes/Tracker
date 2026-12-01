@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T01:47:14.633028+00:00",
+  "updated_at": "2026-12-01T08:53:55.589285+00:00",
   "live_only": true,
   "source_count": 1,
   "errors": [],
@@ -133,6 +133,18 @@
       "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07b8eb",
       "matched_categories": [],
       "score": 16,
+      "source": "UK Find a Tender",
+      "status": "LIVE"
+    },
+    {
+      "title": "Visitor and Events Catering Services",
+      "description": "V&A Dundee is seeking experienced, innovative and commercially capable catering partners to deliver distinctive visitor and events catering services that complement its role as Scotland’s design museum and as an internationally recognised cultural destination. This procurement covers two separate Lots, enabling suppliers to bid for the opportunity that best matches their expertise and operating model.\nBidders may apply for either Lot 1, Lot 2, or both lots, according to their experience, capability and proposed operating model. Each Lot will be assessed independently, and bidders applying for both Lots should ensure that their response clearly demonstrates their ability to meet the requirements of each.\nThe purpose of this stage 1 (SPD) is to assess bidders’ suitability, relevant experience, financial and operational capacity, and ability to deliver the required services. This process will enable the Client to identify those bidders best placed to proceed to the Invitation to Tender stage.\nThe Client currently anticipates inviting five bidders for each Lot to participate in the Invitation to Tender stage. However, the Client reserves the discretion to increase or reduce this number depending on the quality, strength and overall range of responses received at stage 1 (SPD).\nVision for Catering at V&A Dundee\nThe Client vision is to provide welcoming, high-quality and memorable food and drink experiences that form an integral part of every visit. The catering offer should reflect V&A Dundee’s commitment to design, creativity and excellent visitor experience; celebrate Dundee, Scotland and the best of seasonal produce; provide inclusive choices for a wide range of dietary requirements; and operate responsibly through sustainable sourcing, efficient use of resources and reduced waste. Services should be flexible, commercially robust and capable of responding to changing visitor levels, exhibitions, events and special occasions.",
+      "country": "United Kingdom",
+      "buyer": "Design Dundee Limited (V&A Dundee)",
+      "deadline": "2026-12-28T17:00:00Z",
+      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c68a",
+      "matched_categories": [],
+      "score": 12,
       "source": "UK Find a Tender",
       "status": "LIVE"
     },
