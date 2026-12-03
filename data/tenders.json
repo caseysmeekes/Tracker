@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T15:55:53.721030+00:00",
+  "updated_at": "2026-12-03T20:07:05.989946+00:00",
   "live_only": true,
   "source_count": 1,
   "errors": [],
@@ -37,6 +37,18 @@
       "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c09f",
       "matched_categories": [],
       "score": 24,
+      "source": "UK Find a Tender",
+      "status": "LIVE"
+    },
+    {
+      "title": "26100 Smoking Cessation for those with Mental Health Challenges",
+      "description": "The existing specialist stop smoking service for people with mental health challenges was established to address smoking-related inequalities amongst people experiencing mental ill health, including people with severe mental illness, who are significantly more likely to smoke than the general population and often face barriers to accessing mainstream stop smoking services. \nThe commission of the new Smoking Cessation Service for people with mental health challenges, to start on 1st April 2027, will be following the Provider Selection Regime (PSR) requirements and will be tendered via a competitive procurement process.",
+      "country": "United Kingdom",
+      "buyer": "Cambridgeshire County Council",
+      "deadline": "2027-01-11T12:00:00Z",
+      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-0785b3",
+      "matched_categories": [],
+      "score": 16,
       "source": "UK Find a Tender",
       "status": "LIVE"
     },
