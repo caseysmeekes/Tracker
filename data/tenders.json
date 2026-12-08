@@ -1,9 +1,21 @@
 {
-  "updated_at": "2026-12-07T01:44:17.232102+00:00",
+  "updated_at": "2026-12-08T06:23:10.871916+00:00",
   "live_only": true,
-  "source_count": 1,
+  "source_count": 2,
   "errors": [],
   "results": [
+    {
+      "title": "35483965",
+      "description": "35483965 RFP-0022471 Request For Proposal for Panel Refresh and Secondary Procurement Process for Immediate Requirements Supply of Cassette Printers, Consumables and Maintenance Services RFP- 0022471 RFP 12:00 PM 10 Dec 2026 (Pacific/Auckland UTC+13:00) Health New Zealand (Te Whatu Ora)",
+      "country": "New Zealand",
+      "buyer": "",
+      "deadline": "12:00 PM 10 Dec 2026 (Pacific/Auckland UTC+13:00)",
+      "source_url": "https://www.gets.govt.nz/HEALTHNZ/ExternalTenderDetails.htm?id=35483965",
+      "matched_categories": [],
+      "score": 24,
+      "source": "NZ GETS",
+      "status": "LIVE"
+    },
     {
       "title": "Contractor Services Framework Agreement",
       "description": "This framework is for the delivery of the following:\n- Port Infrastructure Works\n- Port Machinery Passenger Access Systems\n- Port Machinery Linkspans\n- Ground Investigation Works\n- Port Maintenance - Electrical\n- Port Maintenance - Minor Civils Works\nFor Ports and Harbours that support the Clyde and Hebridean Ferry Services (CHFS) as the core geographical location. Details of the ports owned and managed by CMAL can be found at the following link - https://www.cmassets.co.uk/harbours/locations/ (copy and paste to browser)\nContracting authorities (clients) named in the Contract Notice have the option to utilise the framework for relevant works within their respective geographical areas.\nTenderers are invited to submit bid(s) for up to 2 Lots within this framework agreement which has a core term of four (4) years.  CMAL reserves the right to extend the framework agreement for a further four (4) years.",
@@ -107,30 +119,6 @@
       "buyer": "Islington Council",
       "deadline": "2026-12-18T12:00:00Z",
       "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-041e16",
-      "matched_categories": [],
-      "score": 16,
-      "source": "UK Find a Tender",
-      "status": "LIVE"
-    },
-    {
-      "title": "FTS054 Leadership, Entrepreneurship and Innovation Framework - Lot 2 Innovation and Digital",
-      "description": "The Leadership, Entrepreneurship and Innovation Framework is separated into two lots:\n-Lot 1 Leadership and Entrepreneurship\n-Lot 2 Innovation and Digital\nThis notice relates solely to Lot 2 of the two-lot framework procurement.\nSeparate Public Contracts Scotland (PCS) notices have been published for each Lot, each with the description ‘FTS054 Leadership, Entrepreneurship and Innovation Framework’.\nThe estimated value of Lot 2 is GBP 604,200.\nThe total estimated value of the framework across Lots 1 and 2 is GBP 1,950,000, which is the value stated in this notice.\nSuppliers may tender for, and be appointed to, one or both Lots.\nLot 2 covers a flexible range of services designed to support organisations to identify, develop, test and adopt innovative ideas, processes, products, services and digital solutions.",
-      "country": "United Kingdom",
-      "buyer": "Highlands and Islands Enterprise",
-      "deadline": "2026-12-18T12:00:00Z",
-      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07bd16",
-      "matched_categories": [],
-      "score": 16,
-      "source": "UK Find a Tender",
-      "status": "LIVE"
-    },
-    {
-      "title": "FTS054 Leadership, Entrepreneurship and Innovation Framework - Lot 1 Leadership and Entrepreneurship",
-      "description": "The Leadership, Entrepreneurship and Innovation Framework is separated into two lots:\n-Lot 1 Leadership and Entrepreneurship\n-Lot 2 Innovation and Digital\nThis notice relates solely to Lot 1 of the two-lot framework procurement.\nSeparate Public Contracts Scotland (PCS) notices have been published for each Lot, each with the description ‘FTS054 Leadership, Entrepreneurship and Innovation Framework’.\nThe estimated value of Lot 1 is GBP 1,345,000.\nThe total estimated value of the framework across Lots 1 and 2 is GBP 1,950,000, which is the value stated in this notice.\nSuppliers may tender for, and be appointed to, one or both Lots.\nLot 1 covers a flexible range of services designed to develop effective leaders, strengthen organisational capability and support entrepreneurial ambition.",
-      "country": "United Kingdom",
-      "buyer": "Highlands and Islands Enterprise",
-      "deadline": "2026-12-18T12:00:00Z",
-      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07bd04",
       "matched_categories": [],
       "score": 16,
       "source": "UK Find a Tender",
