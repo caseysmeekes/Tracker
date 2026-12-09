@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T06:38:53.002210+00:00",
+  "updated_at": "2026-12-09T04:02:33.978371+00:00",
   "live_only": true,
   "source_count": 2,
   "errors": [],
@@ -14,6 +14,18 @@
       "matched_categories": [],
       "score": 24,
       "source": "NZ GETS",
+      "status": "LIVE"
+    },
+    {
+      "title": "Healthier Minds Wellbeing Service",
+      "description": "East Renfrewshire Council on behalf of the Health & Social Care Partnership is inviting tenders, from suitably qualified providers for the Provision of a Healthier Minds Wellbeing Service.\nEast Renfrewshire Council, on behalf of the Health and Social Care Partnership, are commissioning a refreshed service which closely aligns to existing services and our vision to deliver the Promise.  This service will deliver targeted help and support to children, young people, and families to improve mental wellbeing.\nThis procurement will be conducted via the Public Contracts Scotland - Tender portal (PCS-T). We will apply a one stage Open procedure.\nBidders must self-certify their adherence to the conditions of participation via the SPD (Scotland) in PSC-T, and may be required to submit Means of Proof before contract award. Bidders must refer to the specific requirements listed in Section III in this OJEU Contract Notice when completing the SPD in PCS-T.\nThe anticipated start date for the contract is early July 2026. The contract is for an initial period of 2 years plus an optional 1-year extension. It should be noted that extensions are available at the discretion of the Council and are not guaranteed.\nThe estimated value shown below is reflective of the full 3 years being offered. This is not guaranteed.",
+      "country": "United Kingdom",
+      "buyer": "East Renfrewshire Council",
+      "deadline": "2027-01-14T12:00:00Z",
+      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07cd37",
+      "matched_categories": [],
+      "score": 24,
+      "source": "UK Find a Tender",
       "status": "LIVE"
     },
     {
@@ -50,6 +62,18 @@
       "matched_categories": [],
       "score": 24,
       "source": "UK Find a Tender",
+      "status": "LIVE"
+    },
+    {
+      "title": "35546457",
+      "description": "35546457 [None] Fit for Transport Request for Information RFI 3:00 PM 11 Dec 2026 (Pacific/Auckland UTC+13:00) Ministry for Primary Industries",
+      "country": "New Zealand",
+      "buyer": "",
+      "deadline": "3:00 PM 11 Dec 2026 (Pacific/Auckland UTC+13:00)",
+      "source_url": "https://www.gets.govt.nz/MPI/ExternalTenderDetails.htm?id=35546457",
+      "matched_categories": [],
+      "score": 16,
+      "source": "NZ GETS",
       "status": "LIVE"
     },
     {
