@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-09T04:31:59.011202+00:00",
+  "updated_at": "2026-12-10T08:08:53.879355+00:00",
   "live_only": true,
   "source_count": 2,
   "errors": [],
   "results": [
     {
-      "title": "35483965",
-      "description": "35483965 RFP-0022471 Request For Proposal for Panel Refresh and Secondary Procurement Process for Immediate Requirements Supply of Cassette Printers, Consumables and Maintenance Services RFP- 0022471 RFP 12:00 PM 10 Dec 2026 (Pacific/Auckland UTC+13:00) Health New Zealand (Te Whatu Ora)",
-      "country": "New Zealand",
-      "buyer": "",
-      "deadline": "12:00 PM 10 Dec 2026 (Pacific/Auckland UTC+13:00)",
-      "source_url": "https://www.gets.govt.nz/HEALTHNZ/ExternalTenderDetails.htm?id=35483965",
+      "title": "Healthier Minds Wellbeing Service",
+      "description": "East Renfrewshire Council on behalf of the Health & Social Care Partnership is inviting tenders, from suitably qualified providers for the Provision of a Healthier Minds Wellbeing Service.\nEast Renfrewshire Council, on behalf of the Health and Social Care Partnership, are commissioning a refreshed service which closely aligns to existing services and our vision to deliver the Promise.  This service will deliver targeted help and support to children, young people, and families to improve mental wellbeing.\nThis procurement will be conducted via the Public Contracts Scotland - Tender portal (PCS-T). We will apply a one stage Open procedure.\nBidders must self-certify their adherence to the conditions of participation via the SPD (Scotland) in PSC-T, and may be required to submit Means of Proof before contract award. Bidders must refer to the specific requirements listed in Section III in this OJEU Contract Notice when completing the SPD in PCS-T.\nThe anticipated start date for the contract is early July 2026. The contract is for an initial period of 2 years plus an optional 1-year extension. It should be noted that extensions are available at the discretion of the Council and are not guaranteed.\nThe estimated value shown below is reflective of the full 3 years being offered. This is not guaranteed.",
+      "country": "United Kingdom",
+      "buyer": "East Renfrewshire Council",
+      "deadline": "2027-01-14T12:00:00Z",
+      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07ce1a",
       "matched_categories": [],
       "score": 24,
-      "source": "NZ GETS",
+      "source": "UK Find a Tender",
       "status": "LIVE"
     },
     {
@@ -155,18 +155,6 @@
       "buyer": "Design Dundee Limited (V&A Dundee)",
       "deadline": "2026-12-28T17:00:00Z",
       "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c68a",
-      "matched_categories": [],
-      "score": 12,
-      "source": "UK Find a Tender",
-      "status": "LIVE"
-    },
-    {
-      "title": "National Framework Agreement for the provision of Sexual Health Services",
-      "description": "The demand for accessible, high-quality and innovative sexual health services continues to evolve in response to changing population needs, advances in clinical practice, increasing digital delivery models and the ongoing focus on reducing health inequalities.\nThe Framework will provide Relevant Authorities with a fully compliant route for the provision of sexual health services, supporting the commissioning of integrated, digital, clinical, diagnostic, prevention, outreach and specialist support services. The Framework is designed to enable Contracting Authorities to secure services that improve public health outcomes, promote early intervention and prevention, support vulnerable populations, and ensure equitable access to care. \nThe overall aim of the Framework is to provide a compliant route to market facilitating the procurement of various Sexual Health Services. \nThe Framework has been established under The Health Care Services (Provider Selection Regime) Regulations 2023 and The Health Services (Provider Selection Regime) (Wales) Regulations 2025 (and as amended) (together the PSR) for use by all Relevant Authorities (and any future successors to these organisations).\n\"Relevant Authority\" is defined in section 12ZB(7) of the National Health Service Act 2006 and in section 10A(9) of the National Health Service (Wales) Act 2006. It means a combined authority, an integrated care board, a local authority in England, NHS England, an NHS foundation trust or an NHS trust established under section 25 of the National Health Service Act 2006, a county council or county borough council in Wales, a local health board established under section 11 of the National Health Service (Wales) Act 2006, a National Health Service trust established under section 18 of the National Health Service (Wales) Act 2006, or a special health authority established under section 22 of the National Health Service (Wales) Act 2006. \nFor the avoidance of doubt, any successor bodies of any of the above entities shall be entitled to place Orders and shall be deemed Relevant Authorities for the purposes of this Framework.\nThe Framework will be re-opened to new applicants every two years, approximately 90 days before the anniversary of the Framework Commencement Date.",
-      "country": "United Kingdom",
-      "buyer": "COUNTESS OF CHESTER HOSPITAL NHS FOUNDATION TRUST",
-      "deadline": "2027-01-14",
-      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07beed",
       "matched_categories": [],
       "score": 12,
       "source": "UK Find a Tender",
