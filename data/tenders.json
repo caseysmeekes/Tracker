@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T08:42:44.975491+00:00",
+  "updated_at": "2026-12-11T09:37:45.938648+00:00",
   "live_only": true,
-  "source_count": 2,
+  "source_count": 1,
   "errors": [],
   "results": [
     {
@@ -62,18 +62,6 @@
       "matched_categories": [],
       "score": 24,
       "source": "UK Find a Tender",
-      "status": "LIVE"
-    },
-    {
-      "title": "35546457",
-      "description": "35546457 [None] Fit for Transport Request for Information RFI 3:00 PM 11 Dec 2026 (Pacific/Auckland UTC+13:00) Ministry for Primary Industries",
-      "country": "New Zealand",
-      "buyer": "",
-      "deadline": "3:00 PM 11 Dec 2026 (Pacific/Auckland UTC+13:00)",
-      "source_url": "https://www.gets.govt.nz/MPI/ExternalTenderDetails.htm?id=35546457",
-      "matched_categories": [],
-      "score": 16,
-      "source": "NZ GETS",
       "status": "LIVE"
     },
     {
