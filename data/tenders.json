@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T14:53:57.947109+00:00",
+  "updated_at": "2026-12-16T08:54:15.058506+00:00",
   "live_only": true,
-  "source_count": 2,
+  "source_count": 1,
   "errors": [],
   "results": [
     {
@@ -38,18 +38,6 @@
       "matched_categories": [],
       "score": 24,
       "source": "UK Find a Tender",
-      "status": "LIVE"
-    },
-    {
-      "title": "35176540",
-      "description": "35176540 12102026WWIARFP Wastewater Investment Accelerator - Request for Proposal RFP 5:00 PM 16 Dec 2026 (Pacific/Auckland UTC+13:00) National Infrastructure Funding and Financing Ltd",
-      "country": "New Zealand",
-      "buyer": "",
-      "deadline": "5:00 PM 16 Dec 2026 (Pacific/Auckland UTC+13:00)",
-      "source_url": "https://www.gets.govt.nz/CFH/ExternalTenderDetails.htm?id=35176540",
-      "matched_categories": [],
-      "score": 16,
-      "source": "NZ GETS",
       "status": "LIVE"
     },
     {
@@ -107,18 +95,6 @@
       "buyer": "Scottish Government",
       "deadline": "2027-01-13T12:00:00Z",
       "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c5b7",
-      "matched_categories": [],
-      "score": 16,
-      "source": "UK Find a Tender",
-      "status": "LIVE"
-    },
-    {
-      "title": "Telemetry Engineering Support Services",
-      "description": "Scottish Water is establishing a Framework Agreement for Telemetry Engineering Support Services, covering the survey, supply, installation, commissioning, decommissioning and documentation of Remote Telemetry Units (RTUs) and associated communications equipment across Scottish Water's water and wastewater asset base, together with reactive telemetry support. Services may be required anywhere in Scotland, so Suppliers must be able to service all geographic areas.<br/><br/>The scope includes, but is not limited to:<br/><br/>- Desktop and on-site surveys of existing and future telemetry installations, including communications surveys (e.g. 4G, SOGEA, FTTP).<br/>- Procurement of RTUs and associated equipment through Scottish Water's mandatory RTU framework, and Factory Acceptance Testing (FAT) prior to delivery to site.<br/>- Supply and installation of RTU associated communications equipment in accordance with Scottish Water specifications (antennas, surge and lightning protection, cable containment, marshalling, relays, signal conditioners, Modbus PLC communications, data gatherers and inter-site comms).<br/>- Programming and end to end (source to screen) commissioning and testing of new and existing plant monitored by the telemetry top end, including hot swaps of live RTUs.<br/>- Decommissioning of RTUs and associated equipment, including safe removal, return of spares and WEEE compliant disposal.<br/>- Production of IO tag sheets, mimics, risk assessments and method statements, commissioning and FAT records, Ready to Go Live documentation and Operation and Maintenance manuals, in line with Scottish Water procedures and a Common Data Environment aligned to ISO 19650.<br/>- Training for Scottish Water Electrical and Mechanical (E&M) support staff on installed telemetry.<br/>- Additional on-site support to Scottish Water E&M teams for communications failures, reactive faults and minor enhancements, and to supplement Scottish Water maintenance teams during periods of high breakdown volumes or staff shortages.<br/><br/>Work will be delivered on assets within Scottish Water's Operational Technology environment, which is in scope of the Network and Information Systems (NIS) Regulations, in accordance with Scottish Water's Telemetry Realisation Process, telemetry procedures and Engineering Specification Section 633 - Telemetry. The Supplier will act as Principal Contractor only and must provide its own base facilities, as Scottish Water will not make premises available.<br/><br/>Call-off contracts will be awarded under the Framework by direct allocation or mini-competition. Scottish Water may appoint more than one Supplier. Appointment to the Framework does not guarantee any volume or value of work.<br/><br/>This opportunity is aimed at telemetry, SCADA, instrumentation and controls and electrical engineering contractors with proven capability in delivering telemetry installations on operational water and wastewater assets, a competent and suitably qualified workforce, and the capacity to respond across Scotland.",
-      "country": "United Kingdom",
-      "buyer": "Scottish Water",
-      "deadline": "2027-01-20T12:00:00Z",
-      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c2ba",
       "matched_categories": [],
       "score": 16,
       "source": "UK Find a Tender",
