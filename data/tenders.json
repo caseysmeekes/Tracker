@@ -1,9 +1,21 @@
 {
-  "updated_at": "2026-12-16T09:06:14.803818+00:00",
+  "updated_at": "2026-12-17T00:49:33.720809+00:00",
   "live_only": true,
   "source_count": 1,
   "errors": [],
   "results": [
+    {
+      "title": "Framework VCSOs/SMEs Contracts (re-opening PDPS) for NHS Essex ICB",
+      "description": "NHS Essex Integrated Care Board (herein referred to as the Authority) seeks suitably qualified Providers for the establishment of this Framework Agreement for the provision of Voluntary Sector and Specialist SME Contracts in Essex (previously referred to as the Pseudo Dynamic Purchasing System PDPS). The overarching contract period of this Framework Agreement is from the 01/04/2024 - 31/03/2028 (a total of 4-years), with this Tranche 3 (the re-opening of the framework) period from the 01/04/2027 - 31/03/2028. The Framework will re-open on annual basis, as outlined in the tender documentation. <br/>e-procurement Contract Ref: C498991<br/>Tender deadline 15th January 2027 at 17:00hrs.",
+      "country": "United Kingdom",
+      "buyer": "NHS Essex Integrated Care Board",
+      "deadline": "2027-01-15T17:00:00Z",
+      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-042194",
+      "matched_categories": [],
+      "score": 24,
+      "source": "UK Find a Tender",
+      "status": "LIVE"
+    },
     {
       "title": "Provision of Naval Architecture Services for Shetland Islands Council",
       "description": "Shetland Islands Council invites tenders from suitably qualified and experienced organisations for appointment to a multi-supplier Framework Agreement for the provision of naval architecture and vessel construction support services. The Framework Agreement is intended to provide the Council with access to specialist marine consultancy services to support a range of maritime projects, including vessel design, regulatory compliance, feasibility studies, vessel procurement, refits, modifications and associated technical advisory services.",
@@ -37,6 +49,42 @@
       "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07cd37",
       "matched_categories": [],
       "score": 24,
+      "source": "UK Find a Tender",
+      "status": "LIVE"
+    },
+    {
+      "title": "L26062-T-JWSJ Grab & Go Multi Lot Notice",
+      "description": "London Luton Airport Operations Limited (\"LLA\") is voluntarily advertising this opportunity through Find a Tender solely to enhance the profile and visibility of the opportunity. LLA does not consider to be subject to the Procurement Act 2023 and publication of this notice does not constitute an acceptance that the Procurement Act 2023 applies to LLA or to this procurement.\nLondon Luton Airport (LLA) is seeking to appoint Food & Beverage Multi Lot Concession partners, consisting of 6 units/spaces in both airside and landside locations as summarised below. This is a multi- category and lot tender for operators in the Food & Beverage category. Bidders will need to evidence that they can deliver results in line with the airport's ambitions to enhance the retail experience and Food & Beverage offer with a focus on menu, ranging, design and passenger experience for 19 million passengers (as per our current capacity).  The contract period is seven years for each lot and tendered opportunity.\nThis is a two-stage procurement process. Applicants successfully completing the Pre-Qualification Questionnaire (PQQ) stage will be invited to participate in the Request for Bid (RFB) stage. The procurement documents are available via the Jaggaer eProcurement portal.",
+      "country": "United Kingdom",
+      "buyer": "LONDON LUTON AIRPORT OPERATIONS LIMITED",
+      "deadline": "2026-12-18T12:00:00Z",
+      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07d426",
+      "matched_categories": [],
+      "score": 16,
+      "source": "UK Find a Tender",
+      "status": "LIVE"
+    },
+    {
+      "title": "L26061-T-JWSJ Coffee Shop Multi Lot Tender",
+      "description": "London Luton Airport Operations Limited (\"LLA\") is voluntarily advertising this opportunity through Find a Tender solely to enhance the profile and visibility of the opportunity. LLA does not consider to be subject to the Procurement Act 2023 and publication of this notice does not constitute an acceptance that the Procurement Act 2023 applies to LLA or to this procurement.\nLondon Luton Airport (LLA) is seeking to appoint Coffee Led Concession partners. This Coffee led Multi Lot Concession tender consists of 9 units/spaces in both airside and landside locations. This is a multi- category and lot tender for operators in the Coffee led category. The contract period is seven years for each lot and tendered opportunity.\nThis is a two-stage procurement process. Applicants successfully completing the Pre-Qualification Questionnaire (PQQ) stage will be invited to participate in the Request for Bid (RFB) stage. The procurement documents are available via the Jaggaer eProcurement portal.",
+      "country": "United Kingdom",
+      "buyer": "LONDON LUTON AIRPORT OPERATIONS LIMITED",
+      "deadline": "2026-12-18T12:00:00Z",
+      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07d419",
+      "matched_categories": [],
+      "score": 16,
+      "source": "UK Find a Tender",
+      "status": "LIVE"
+    },
+    {
+      "title": "HHP Investment Works Framework - Uist & Barra",
+      "description": "This Invitation to Tender (ITT) is issued by Hebridean Housing Partnership Limited (HHP) for the establishment of the Uist & Barra Investment Works Framework 2027–2032 (the Framework). The Framework will deliver HHP's planned investment works programme to its homes in Uist and Barra.\nPlease note this replaces the contract notice DEC570752 which was incorrectly titled.",
+      "country": "United Kingdom",
+      "buyer": "Hebridean Housing Partnership Ltd",
+      "deadline": "2027-01-29T12:00:00Z",
+      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07d3e5",
+      "matched_categories": [],
+      "score": 16,
       "source": "UK Find a Tender",
       "status": "LIVE"
     },
