@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T01:16:39.551109+00:00",
+  "updated_at": "2026-12-17T22:42:17.552624+00:00",
   "live_only": true,
-  "source_count": 1,
+  "source_count": 2,
   "errors": [],
   "results": [
     {
@@ -49,6 +49,30 @@
       "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07cd37",
       "matched_categories": [],
       "score": 24,
+      "source": "UK Find a Tender",
+      "status": "LIVE"
+    },
+    {
+      "title": "35641613",
+      "description": "35641613 DIA/2026/009 Request For Proposal (RFP) - Applicant Tracking System (ATS) RFP 5:00 PM 21 Dec 2026 (Pacific/Auckland UTC+13:00) Department of Internal Affairs",
+      "country": "New Zealand",
+      "buyer": "",
+      "deadline": "5:00 PM 21 Dec 2026 (Pacific/Auckland UTC+13:00)",
+      "source_url": "https://www.gets.govt.nz/DIA/ExternalTenderDetails.htm?id=35641613",
+      "matched_categories": [],
+      "score": 16,
+      "source": "NZ GETS",
+      "status": "LIVE"
+    },
+    {
+      "title": "Asbestos Surveying & Analytical Services",
+      "description": "NHS Greater Glasgow and Clyde (GG&C) (“the participating authority”) and NHS Golden Jubilee require suitably qualified, competent and experienced Consultants to provide a range of Asbestos Surveying and Analytical Services through a framework agreement. In addition NHS Lanarkshire will have the option to access this framework agreement if they so choose. NHS GGC are aware the NHS Lanarkshire are currently looking to progress their own procurement to establish a contract separate to this procurement.",
+      "country": "United Kingdom",
+      "buyer": "NHS Greater Glasgow and Clyde",
+      "deadline": "2027-03-23T12:00:00Z",
+      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07d5d8",
+      "matched_categories": [],
+      "score": 16,
       "source": "UK Find a Tender",
       "status": "LIVE"
     },
@@ -133,30 +157,6 @@
       "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-051537",
       "matched_categories": [],
       "score": 16,
-      "source": "UK Find a Tender",
-      "status": "LIVE"
-    },
-    {
-      "title": "Personal Protective Equipment Framework",
-      "description": "The Scottish Government, acting through Marine Directorate, invites tenders for a Framework Agreement for the supply of personal protective equipment (PPE) as part of Marine Directorate’s commitment to meeting health and safety requirements for its staff.\nThis will be a single party supply Framework agreement.",
-      "country": "United Kingdom",
-      "buyer": "Scottish Government",
-      "deadline": "2027-01-13T12:00:00Z",
-      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c5b7",
-      "matched_categories": [],
-      "score": 16,
-      "source": "UK Find a Tender",
-      "status": "LIVE"
-    },
-    {
-      "title": "Visitor and Events Catering Services",
-      "description": "V&A Dundee is seeking experienced, innovative and commercially capable catering partners to deliver distinctive visitor and events catering services that complement its role as Scotland’s design museum and as an internationally recognised cultural destination. This procurement covers two separate Lots, enabling suppliers to bid for the opportunity that best matches their expertise and operating model.\nBidders may apply for either Lot 1, Lot 2, or both lots, according to their experience, capability and proposed operating model. Each Lot will be assessed independently, and bidders applying for both Lots should ensure that their response clearly demonstrates their ability to meet the requirements of each.\nThe purpose of this stage 1 (SPD) is to assess bidders’ suitability, relevant experience, financial and operational capacity, and ability to deliver the required services. This process will enable the Client to identify those bidders best placed to proceed to the Invitation to Tender stage.\nThe Client currently anticipates inviting five bidders for each Lot to participate in the Invitation to Tender stage. However, the Client reserves the discretion to increase or reduce this number depending on the quality, strength and overall range of responses received at stage 1 (SPD).\nVision for Catering at V&A Dundee\nThe Client vision is to provide welcoming, high-quality and memorable food and drink experiences that form an integral part of every visit. The catering offer should reflect V&A Dundee’s commitment to design, creativity and excellent visitor experience; celebrate Dundee, Scotland and the best of seasonal produce; provide inclusive choices for a wide range of dietary requirements; and operate responsibly through sustainable sourcing, efficient use of resources and reduced waste. Services should be flexible, commercially robust and capable of responding to changing visitor levels, exhibitions, events and special occasions.",
-      "country": "United Kingdom",
-      "buyer": "Design Dundee Limited (V&A Dundee)",
-      "deadline": "2026-12-28T17:00:00Z",
-      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07c68a",
-      "matched_categories": [],
-      "score": 12,
       "source": "UK Find a Tender",
       "status": "LIVE"
     }
