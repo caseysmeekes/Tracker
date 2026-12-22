@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T23:02:46.779693+00:00",
+  "updated_at": "2026-12-22T01:15:26.990509+00:00",
   "live_only": true,
-  "source_count": 2,
+  "source_count": 1,
   "errors": [],
   "results": [
     {
@@ -53,15 +53,27 @@
       "status": "LIVE"
     },
     {
-      "title": "35641613",
-      "description": "35641613 DIA/2026/009 Request For Proposal (RFP) - Applicant Tracking System (ATS) RFP 5:00 PM 21 Dec 2026 (Pacific/Auckland UTC+13:00) Department of Internal Affairs",
-      "country": "New Zealand",
-      "buyer": "",
-      "deadline": "5:00 PM 21 Dec 2026 (Pacific/Auckland UTC+13:00)",
-      "source_url": "https://www.gets.govt.nz/DIA/ExternalTenderDetails.htm?id=35641613",
+      "title": "NHS LPP Patient Transport Services Framework (LPP/2025/001)",
+      "description": "Guy's and St Thomas' NHS Foundation Trust as host of NHS London Procurement Partnership’ is establishing a framework agreement for the provision of Patient Transport Services. The framework covers five lots across 10 regions in England: <br/>Lot 1 Core Patient Transport Services;<br/>Lot 2 High Dependency Patient Transport Services; <br/>Lot 3 Mental Health and Secure Patient Transport Services; <br/>Lot 4 Resilience Patient Transport Services; and <br/>Lot 5 Combined Service Provision.<br/><br/>Across 10 Geographical Regions: <br/>Region A - North East<br/>Region B - North West<br/>Region C - Yorkshire<br/>Region D - East Midlands<br/>Region E - West Midlands<br/>Region F - East of England<br/>Region G - London<br/>Region H - South East Coast<br/>Region I - South Central<br/>Region J - South West<br/><br/>The framework will be available for use by the relevant authorities identified in the procurement documents, including NHS England, integrated care boards, NHS trusts, NHS foundation trusts, local authorities and combined authorities, where they are acting as relevant authorities for the purposes of the Health Care Services (Provider Selection Regime) Regulations 2023. <br/><br/>The framework agreement will have an initial term of two years, with the option to extend for up to a further two years, giving a maximum term of four years",
+      "country": "United Kingdom",
+      "buyer": "Guy's and St Thomas' NHS Foundation Trust",
+      "deadline": "2026-12-22T18:00:00Z",
+      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07d848",
       "matched_categories": [],
       "score": 16,
-      "source": "NZ GETS",
+      "source": "UK Find a Tender",
+      "status": "LIVE"
+    },
+    {
+      "title": "CE-54-26 - Remedial Damp Works Framework Agreement",
+      "description": "South Ayrshire Council requires to establish a multi-supplier Framework Agreement for measured works, with Contractors who can demonstrate suitable experience and capacity who can deliver a high-quality service to carry out Remedial Works to Damp Houses within Council owned domestic and non-domestic (when required) properties throughout South Ayrshire.\nWorks will be undertaken within properties owned by South Ayrshire Council owned properties and will generally be carried out in occupied premises.  The scope of works includes, but will not be limited to, the removal and disposal of damp, or defective, cavity wall insulation with ancillary trades; inspection, repair and remediation repairs to Damp solums, timber treatment works, including repair and replacement of timber affected by rot or decay, and supply and installation of mechanical ventilation systems and associated works.\nContractors shall be required to minimise disruption to tenants, maintain safe working practices at all times, and ensure that all properties are left in a clean and habitable condition upon completion of the works.\nThe appointed Contractors will be required to demonstrate sufficient capacity and resources to respond to works in the required timescale set out by Awaab’s Law, and all associated statutory requirements.   Tenderers also must ensure they remain fully informed of all current and forthcoming legislative changes which may affect timescales or works required.\nThis will be a single lot multi provider Framework Agreement with up to four (4) Contractors to be appointed.\nThis Framework Agreement WILL NOT be ranked.",
+      "country": "United Kingdom",
+      "buyer": "South Ayrshire Council",
+      "deadline": "2027-02-08T12:00:00Z",
+      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07d7b3",
+      "matched_categories": [],
+      "score": 16,
+      "source": "UK Find a Tender",
       "status": "LIVE"
     },
     {
