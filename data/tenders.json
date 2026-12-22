@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:57:34.369070+00:00",
+  "updated_at": "2026-12-22T23:44:30.292521+00:00",
   "live_only": true,
   "source_count": 1,
   "errors": [],
@@ -49,18 +49,6 @@
       "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07cd37",
       "matched_categories": [],
       "score": 24,
-      "source": "UK Find a Tender",
-      "status": "LIVE"
-    },
-    {
-      "title": "NHS LPP Patient Transport Services Framework (LPP/2025/001)",
-      "description": "Guy's and St Thomas' NHS Foundation Trust as host of NHS London Procurement Partnership’ is establishing a framework agreement for the provision of Patient Transport Services. The framework covers five lots across 10 regions in England: <br/>Lot 1 Core Patient Transport Services;<br/>Lot 2 High Dependency Patient Transport Services; <br/>Lot 3 Mental Health and Secure Patient Transport Services; <br/>Lot 4 Resilience Patient Transport Services; and <br/>Lot 5 Combined Service Provision.<br/><br/>Across 10 Geographical Regions: <br/>Region A - North East<br/>Region B - North West<br/>Region C - Yorkshire<br/>Region D - East Midlands<br/>Region E - West Midlands<br/>Region F - East of England<br/>Region G - London<br/>Region H - South East Coast<br/>Region I - South Central<br/>Region J - South West<br/><br/>The framework will be available for use by the relevant authorities identified in the procurement documents, including NHS England, integrated care boards, NHS trusts, NHS foundation trusts, local authorities and combined authorities, where they are acting as relevant authorities for the purposes of the Health Care Services (Provider Selection Regime) Regulations 2023. <br/><br/>The framework agreement will have an initial term of two years, with the option to extend for up to a further two years, giving a maximum term of four years",
-      "country": "United Kingdom",
-      "buyer": "Guy's and St Thomas' NHS Foundation Trust",
-      "deadline": "2026-12-22T18:00:00Z",
-      "source_url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-07d848",
-      "matched_categories": [],
-      "score": 16,
       "source": "UK Find a Tender",
       "status": "LIVE"
     },
